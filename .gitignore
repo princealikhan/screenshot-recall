@@ -1,0 +1,7 @@
+# Your images and what the AI wrote about them. Never commit these.
+_drop/
+_processed/
+data/
+
+node_modules/
+.DS_Store

@@ -1,0 +1,17 @@
+{
+  "name": "screenshot-recall",
+  "version": "0.1.0",
+  "description": "Drop in screenshots, let your AI CLI describe them, find them again. Local JSON files, no database.",
+  "type": "module",
+  "private": true,
+  "keywords": ["screenshots", "search", "claude-code", "gemini-cli", "local-first"],
+  "license": "MIT",
+  "engines": { "node": ">=20.9.0" },
+  "scripts": {
+    "analyze": "node src/analyze.js",
+    "start": "node src/server.js",
+    "check": "node src/check.js",
+    "test": "node --test"
+  },
+  "dependencies": { "sharp": "^0.35.6" }
+}
